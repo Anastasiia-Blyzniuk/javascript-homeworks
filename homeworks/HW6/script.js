@@ -18,7 +18,6 @@ for (const suit of suits) {
     }
 }
 console.log('Уся колода:', deck);
-
 const spadeAce = deck.find(card =>
     card.cardSuit === 'spade' && card.value === 'ace'
 );
