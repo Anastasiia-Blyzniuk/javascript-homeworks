@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#courses-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.course-block {
+    border: 2px solid red;
+    padding: 15px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.title-block {
+    grid-column: 1 / 3;
+    border: 2px solid darkblue;
+    padding: 10px;
+}
+
+.month-block,
+.hour-block {
+    border: 2px solid darkblue;
+    padding: 10px;
+}
+
+.modules-block {
+    grid-column: 1 / 3;
+    border: 2px solid darkblue;
+    padding: 10px;
+}
+
+.modules-block ul {
+    margin: 0;
+    padding-left: 25px;
+}
+
+.modules-block li {
+    padding: 3px;
+}
