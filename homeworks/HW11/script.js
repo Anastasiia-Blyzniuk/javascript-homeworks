@@ -20,7 +20,6 @@ fetch('https://dummyjson.com/recipes?limit=0')
             ingredientsTitle.innerText = 'Ingredients:';
 
             const ingredientsList = document.createElement('ul');
-
             for (const ingredient of recipe.ingredients) {
                 const ingredientItem = document.createElement('li');
                 ingredientItem.innerText = ingredient;
